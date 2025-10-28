@@ -1,0 +1,71 @@
+[debug] [2025-10-28T14:21:43.957Z] ----------------------------------------------------------------------
+[debug] [2025-10-28T14:21:43.966Z] Command:       /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/firebase init
+[debug] [2025-10-28T14:21:43.967Z] CLI Version:   14.22.0
+[debug] [2025-10-28T14:21:43.967Z] Platform:      android
+[debug] [2025-10-28T14:21:43.968Z] Node Version:  v24.9.0
+[debug] [2025-10-28T14:21:43.968Z] Time:          Tue Oct 28 2025 17:51:43 GMT+0330 (Iran Standard Time)
+[debug] [2025-10-28T14:21:43.969Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /data/data/com.termux/files/home/mysite
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-10-28T14:23:38.528Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-28T14:23:38.529Z] > authorizing via signed-in user (aj5152097@gmail.com)
+[debug] [2025-10-28T14:24:04.536Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:04.537Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:04.547Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-10-28T14:24:04.547Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"myfirstsite2025"}
+[debug] [2025-10-28T14:24:08.988Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-10-28T14:24:08.989Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"myfirstsite2025-632db"}
+[debug] [2025-10-28T14:24:43.653Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:43.654Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:43.657Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-10-28T14:24:43.657Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"myfirstsite2025"}
+[debug] [2025-10-28T14:24:45.501Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-10-28T14:24:45.502Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"myfirstsite2025-ca12e"}
+[debug] [2025-10-28T14:24:54.575Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:54.575Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:24:54.578Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-10-28T14:24:54.578Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"myfirstsite2025"}
+[debug] [2025-10-28T14:24:56.280Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-10-28T14:24:56.281Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"myfirstsite2025-74c7d"}
+[debug] [2025-10-28T14:25:14.049Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:25:14.049Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:25:14.052Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-10-28T14:25:14.052Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"alisite"}
+[debug] [2025-10-28T14:25:15.758Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-10-28T14:25:15.759Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"alisite-daae4"}
+[debug] [2025-10-28T14:25:48.411Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:25:48.412Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:25:48.414Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-10-28T14:25:48.415Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"alisite_12"}
+[debug] [2025-10-28T14:25:51.199Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 400
+[debug] [2025-10-28T14:25:51.201Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"error":{"code":400,"message":"Request contains an invalid argument.","status":"INVALID_ARGUMENT"}}
+[debug] [2025-10-28T14:25:51.206Z] Couldn't check if project ID alisite_12 is available. Original error: FirebaseError: Failed to check if project ID is available. See firebase-debug.log for more info.
+[debug] [2025-10-28T14:26:08.932Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:26:08.932Z] Checked if tokens are valid: true, expires at: 1761664835859
+[debug] [2025-10-28T14:26:08.933Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-10-28T14:26:08.933Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"alisite_12","name":"alisite_12"}
+[debug] [2025-10-28T14:26:11.157Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 400
+[debug] [2025-10-28T14:26:11.158Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":400,"message":"Request contains an invalid argument.","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.BadRequest","fieldViolations":[{"field":"project_id","description":"project_id contains invalid characters"},{"field":"display_name","description":"project display name contains invalid characters"}]},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"url":"https://cloud.google.com/resource-manager/reference/rest/v1/projects"}]}]}}
+[debug] [2025-10-28T14:26:13.010Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 400, Request contains an invalid argument.
+    at responseToError (/data/data/com.termux/files/usr/lib/node_modules/firebase-tools/lib/responseToError.js:53:12)
+    at RetryOperation._fn (/data/data/com.termux/files/usr/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
